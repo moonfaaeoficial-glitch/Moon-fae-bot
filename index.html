@@ -1,5 +1,7 @@
 
-<!DOCTYPE html>
+
+
+ <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -16,31 +18,38 @@
   --text:#f5f0ff;
   --muted:#aaa1bb;
   --border:#302641;
+  --green:#78d6a2;
 }
+
 * {box-sizing:border-box}
+
 body {
   margin:0;
   background:var(--bg);
   color:var(--text);
   font-family:Arial,sans-serif;
 }
+
 header {
   text-align:center;
   padding:28px 15px;
   background:linear-gradient(150deg,#281b3d,#100d1b,#090811);
   border-bottom:1px solid var(--border);
 }
+
 .logo {
   font-size:30px;
   font-weight:bold;
   letter-spacing:3px;
   color:var(--light);
 }
+
 header p {
   color:var(--muted);
   font-size:12px;
   letter-spacing:2px;
 }
+
 .premium {
   display:inline-block;
   margin-top:8px;
@@ -50,6 +59,7 @@ header p {
   color:var(--light);
   font-size:11px;
 }
+
 nav {
   display:flex;
   justify-content:center;
@@ -62,26 +72,31 @@ nav {
   z-index:5;
   border-bottom:1px solid var(--border);
 }
+
 nav button {
   background:#211a30;
   border:1px solid var(--border);
   color:#d8c8f5;
-  padding:12px 17px;
+  padding:12px 15px;
   border-radius:12px;
   font-weight:bold;
   cursor:pointer;
 }
+
 nav button.active {
   background:#e0d0ff;
   color:#21152e;
 }
+
 .page {
   display:none;
-  max-width:850px;
+  max-width:1000px;
   margin:auto;
   padding:22px 16px 40px;
 }
+
 .page.active {display:block}
+
 .welcome {
   text-align:center;
   padding:30px 15px;
@@ -89,14 +104,17 @@ nav button.active {
   border:1px solid var(--border);
   border-radius:20px;
 }
+
 .welcome h1 {
   color:var(--light);
   font-size:27px;
 }
+
 .welcome p {
   color:var(--muted);
   line-height:1.6;
 }
+
 .btn {
   display:inline-block;
   text-decoration:none;
@@ -109,6 +127,7 @@ nav button.active {
   font-weight:bold;
   cursor:pointer;
 }
+
 .card {
   background:var(--card);
   border:1px solid var(--border);
@@ -116,11 +135,14 @@ nav button.active {
   padding:20px;
   margin:15px 0;
 }
+
 .card h2 {color:var(--light)}
+
 .card p {
   color:var(--muted);
   line-height:1.5;
 }
+
 input {
   width:100%;
   padding:15px;
@@ -132,20 +154,26 @@ input {
   font-size:15px;
   outline:none;
 }
+
 input:focus {border-color:var(--purple)}
+
 .full {width:100%;margin-top:10px}
+
 .notice {
   font-size:12px;
   color:var(--muted);
   line-height:1.6;
 }
+
 .search {margin-bottom:12px}
+
 .categories {
   display:flex;
   flex-wrap:wrap;
   gap:8px;
   margin:15px 0;
 }
+
 .category {
   border:1px solid var(--border);
   border-radius:30px;
@@ -154,18 +182,19 @@ input:focus {border-color:var(--purple)}
   color:#c5bbd6;
   cursor:pointer;
 }
+
 .category.active {
   background:#e8dcff;
   color:#21152e;
 }
-.section-title {
-  color:var(--light);
-  margin-top:27px;
-}
+
+.section-title {color:var(--light);margin-top:27px}
+
 .section-description {
   color:var(--muted);
   font-size:13px;
 }
+
 .command {
   background:var(--card);
   border:1px solid var(--border);
@@ -173,39 +202,201 @@ input:focus {border-color:var(--purple)}
   padding:16px;
   margin:11px 0;
 }
+
 .command-top {
   display:flex;
   justify-content:space-between;
   align-items:center;
   gap:8px;
 }
+
 .command-name {
   color:#e0d0ff;
   font-weight:bold;
   overflow-wrap:anywhere;
 }
+
 .copy {
   border:0;
   background:#302442;
   color:#d8c8f5;
   padding:9px 12px;
   border-radius:9px;
+  cursor:pointer;
 }
+
 .command p {
   color:#d0c9dc;
   font-size:14px;
   line-height:1.5;
 }
+
 .alias {
   color:var(--muted);
   font-size:12px;
 }
+
 .empty {
   display:none;
   text-align:center;
   padding:25px;
   color:var(--muted);
 }
+
+/* PANEL DE CONTROL */
+
+.dashboard-heading {
+  margin-bottom:20px;
+}
+
+.dashboard-heading h1 {
+  color:var(--light);
+  font-size:27px;
+  margin-bottom:8px;
+}
+
+.dashboard-heading p {
+  color:var(--muted);
+  line-height:1.5;
+}
+
+.dashboard-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+  margin:18px 0;
+}
+
+.stat-card {
+  background:linear-gradient(145deg,#1d1730,#12101d);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:18px;
+  min-width:0;
+}
+
+.stat-icon {
+  font-size:22px;
+  margin-bottom:12px;
+}
+
+.stat-number {
+  color:var(--light);
+  font-size:27px;
+  font-weight:bold;
+  margin:7px 0;
+}
+
+.stat-label {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.status-box {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  background:#171323;
+  border:1px solid var(--border);
+  padding:16px;
+  border-radius:13px;
+  margin-top:12px;
+}
+
+.status-text {
+  font-weight:bold;
+  color:var(--light);
+}
+
+.status-pending {
+  color:#e9c58a;
+  background:#352918;
+  border:1px solid #76562b;
+  border-radius:20px;
+  padding:7px 11px;
+  font-size:11px;
+  font-weight:bold;
+}
+
+.status-ready {
+  color:var(--green);
+}
+
+.quick-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;
+  margin-top:15px;
+}
+
+.quick-button {
+  background:#211a30;
+  border:1px solid var(--border);
+  color:var(--light);
+  padding:17px 10px;
+  border-radius:13px;
+  text-align:left;
+  font-weight:bold;
+  cursor:pointer;
+  line-height:1.5;
+}
+
+.quick-button span {
+  display:block;
+  font-size:22px;
+  margin-bottom:7px;
+}
+
+.activity-item {
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  padding:14px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.activity-item:last-child {border-bottom:0}
+
+.activity-icon {
+  width:35px;
+  height:35px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#302442;
+  flex-shrink:0;
+}
+
+.activity-item strong {
+  color:var(--light);
+  font-size:13px;
+}
+
+.activity-item p {
+  margin:5px 0 0;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.5;
+}
+
+.progress-track {
+  height:7px;
+  background:#302442;
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:12px;
+}
+
+.progress-fill {
+  height:100%;
+  width:100%;
+  background:var(--purple);
+  border-radius:10px;
+}
+
 footer {
   text-align:center;
   padding:25px;
@@ -213,13 +404,17 @@ footer {
   border-top:1px solid var(--border);
   font-size:12px;
 }
+
 @media(max-width:480px) {
   nav {gap:5px}
   nav button {
-    padding:11px 12px;
-    font-size:12px;
+    padding:11px 10px;
+    font-size:11px;
   }
   .welcome h1 {font-size:24px}
+  .dashboard-grid {gap:9px}
+  .stat-card {padding:14px}
+  .stat-number {font-size:23px}
 }
 </style>
 </head>
@@ -234,12 +429,14 @@ footer {
 
 <nav>
   <button class="active" onclick="showPage('home',this)">⌂ Inicio</button>
+  <button onclick="showPage('dashboard',this)">▦ Panel</button>
   <button onclick="showPage('connect',this)">♧ Conectar</button>
   <button onclick="showPage('commands',this)">✧ Comandos</button>
   <button onclick="showPage('subbot',this)">✧ Sub Bot</button>
 </nav>
 
 <!-- INICIO -->
+
 <section class="page active" id="home">
 
   <div class="welcome">
@@ -271,8 +468,7 @@ footer {
       actualizaciones y nuevas funciones.
       ¡Acompáñanos en nuestra comunidad!
     </p>
-    <a
-      class="btn full"
+    <a class="btn full"
       href="https://whatsapp.com/channel/0029Vb8bYG03wtbG0XWvfL2s"
       target="_blank"
       rel="noopener noreferrer">
@@ -298,7 +494,166 @@ footer {
 
 </section>
 
-<!-- CONECTAR: PRÓXIMAMENTE -->
+<!-- PANEL DE CONTROL -->
+
+<section class="page" id="dashboard">
+
+  <div class="dashboard-heading">
+    <h1>✧ Panel de Control</h1>
+    <p>
+      Bienvenido al centro de administración de Moon Fae Bot.
+      Consulta la información general de la plataforma.
+    </p>
+  </div>
+
+  <div class="welcome" style="text-align:left;padding:22px">
+    <h2 style="color:var(--light);margin-top:0">
+      MOON FAE BOT
+    </h2>
+    <p>
+      Tu espacio de administración y herramientas.
+      Desde aquí puedes consultar el catálogo y acceder
+      rápidamente a las secciones principales.
+    </p>
+    <span class="status-pending">SISTEMA EN CONFIGURACIÓN</span>
+  </div>
+
+  <div class="dashboard-grid">
+
+    <div class="stat-card">
+      <div class="stat-icon">✧</div>
+      <div class="stat-number" id="statCommands">0</div>
+      <div class="stat-label">Comandos en catálogo</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">▦</div>
+      <div class="stat-number" id="statCategories">0</div>
+      <div class="stat-label">Categorías disponibles</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">♧</div>
+      <div class="stat-number">1</div>
+      <div class="stat-label">Bot principal planificado</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">⚙</div>
+      <div class="stat-number">1.0</div>
+      <div class="stat-label">Versión de la página</div>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>✧ Estado del sistema</h2>
+
+    <div class="status-box">
+      <div>
+        <div class="status-text">Bot de WhatsApp</div>
+        <p class="notice">Conexión con servidor</p>
+      </div>
+      <span class="status-pending">PENDIENTE</span>
+    </div>
+
+    <div class="status-box">
+      <div>
+        <div class="status-text">Sub Bot</div>
+        <p class="notice">Sistema de vinculación</p>
+      </div>
+      <span class="status-pending">PRÓXIMAMENTE</span>
+    </div>
+
+    <div class="status-box">
+      <div>
+        <div class="status-text">Prem Bot</div>
+        <p class="notice">Segundo lanzamiento</p>
+      </div>
+      <span class="status-pending">PRÓXIMAMENTE</span>
+    </div>
+
+    <div class="status-box">
+      <div>
+        <div class="status-text">Página web</div>
+        <p class="notice">Interfaz disponible</p>
+      </div>
+      <span class="status-ready">PREPARADA</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✧ Accesos rápidos</h2>
+    <p>Entra directamente a las herramientas principales.</p>
+
+    <div class="quick-grid">
+
+      <button class="quick-button" onclick="showPage('commands')">
+        <span>✧</span>
+        Catálogo de comandos
+      </button>
+
+      <button class="quick-button" onclick="showPage('connect')">
+        <span>♧</span>
+        Conectar bot
+      </button>
+
+      <button class="quick-button" onclick="showPage('subbot')">
+        <span>♡</span>
+        Sub Bot
+      </button>
+
+      <button class="quick-button" onclick="showPage('home')">
+        <span>⌂</span>
+        Página principal
+      </button>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✧ Actividad y novedades</h2>
+
+    <div class="activity-item">
+      <div class="activity-icon">✧</div>
+      <div>
+        <strong>Panel de control incorporado</strong>
+        <p>Se agregó el nuevo centro de administración.</p>
+      </div>
+    </div>
+
+    <div class="activity-item">
+      <div class="activity-icon">▦</div>
+      <div>
+        <strong>Catálogo de comandos</strong>
+        <p>Consulta las herramientas disponibles en la página.</p>
+      </div>
+    </div>
+
+    <div class="activity-item">
+      <div class="activity-icon">♧</div>
+      <div>
+        <strong>Próximo lanzamiento</strong>
+        <p>Moon Fae Sub Bot será la primera versión de conexión.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>✧ Información de la plataforma</h2>
+    <p>
+      Nombre: MOON FAE BOT<br>
+      Edición: Premium<br>
+      Versión de página: 1.0<br>
+      Estado: En desarrollo
+    </p>
+  </div>
+
+</section>
+
+<!-- CONECTAR -->
+
 <section class="page" id="connect">
 
   <div class="welcome">
@@ -325,6 +680,7 @@ footer {
 </section>
 
 <!-- COMANDOS -->
+
 <section class="page" id="commands">
 
   <input
@@ -342,6 +698,7 @@ footer {
 </section>
 
 <!-- SUB BOT -->
+
 <section class="page" id="subbot">
 
   <div class="welcome">
@@ -377,8 +734,7 @@ footer {
       <div id="connectionResult"></div>
 
       <p class="notice">
-        La conexión real estará disponible cuando
-        el servidor de Sub Bot esté habilitado.
+        El sistema de vinculación todavía no está habilitado.
         Por ahora, no introduzcas tu número.
       </p>
     </div>
@@ -415,7 +771,10 @@ footer {
 
 <script>
 
+/* NAVEGACIÓN */
+
 function showPage(id,button) {
+
   const page=document.getElementById(id);
   if(!page) return;
 
@@ -438,7 +797,10 @@ function showPage(id,button) {
   window.scrollTo(0,0);
 }
 
+/* CONEXIÓN */
+
 function requestCode() {
+
   const result=document.getElementById('connectionResult');
 
   result.innerHTML=`
@@ -567,98 +929,28 @@ const categoryBox=document.getElementById("categories");
 const list=document.getElementById("commandList");
 const search=document.getElementById("search");
 
+/* ACTUALIZAR ESTADÍSTICAS */
+
+function updateDashboard() {
+
+  const totalCommands=commands.reduce(
+    (total,section)=>total+section.items.length,0
+  );
+
+  document.getElementById("statCommands").textContent=totalCommands;
+  document.getElementById("statCategories").textContent=commands.length;
+
+}
+
+/* MOSTRAR COMANDOS */
+
 function render() {
+
   categoryBox.innerHTML="";
   list.innerHTML="";
 
   categories.forEach(category=>{
+
     const button=document.createElement("button");
-    button.className="category "+(selected===category?"active":"");
-    button.textContent=category;
-    button.onclick=()=>{
-      selected=category;
-      render();
-    };
-    categoryBox.appendChild(button);
-  });
 
-  const query=search.value.toLowerCase();
-  let count=0;
-
-  commands.forEach(section=>{
-    if(selected!=="Todos" && selected!==section.category) return;
-
-    const filtered=section.items.filter(item=>
-      item.join(" ").toLowerCase().includes(query)
-    );
-
-    if(!filtered.length) return;
-    count+=filtered.length;
-
-    const title=document.createElement("h2");
-    title.className="section-title";
-    title.textContent="✧ "+section.category;
-    list.appendChild(title);
-
-    const description=document.createElement("p");
-    description.className="section-description";
-    description.textContent=section.description;
-    list.appendChild(description);
-
-    filtered.forEach(item=>{
-      const card=document.createElement("div");
-      card.className="command";
-
-      const top=document.createElement("div");
-      top.className="command-top";
-
-      const name=document.createElement("span");
-      name.className="command-name";
-      name.textContent=item[0];
-
-      const copy=document.createElement("button");
-      copy.className="copy";
-      copy.textContent="Copiar";
-
-      copy.onclick=async()=>{
-        try {
-          await navigator.clipboard.writeText(item[0]);
-          copy.textContent="¡Copiado!";
-        } catch {
-          copy.textContent="No disponible";
-        }
-
-        setTimeout(()=>{
-          copy.textContent="Copiar";
-        },1800);
-      };
-
-      top.append(name,copy);
-      card.appendChild(top);
-
-      const text=document.createElement("p");
-      text.textContent=item[1];
-      card.appendChild(text);
-
-      if(item[2]) {
-        const alias=document.createElement("div");
-        alias.className="alias";
-        alias.textContent="También: "+item[2];
-        card.appendChild(alias);
-      }
-
-      list.appendChild(card);
-    });
-  });
-
-  document.getElementById("total").textContent=count+" comandos";
-  document.getElementById("empty").style.display=
-    count===0?"block":"none";
-}
-
-search.addEventListener("input",render);
-render();
-
-</script>
-</body>
-</html>
+    button.className="c
